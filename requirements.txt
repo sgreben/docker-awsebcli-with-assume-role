@@ -1,2 +1,2 @@
 awscli==1.46.3
-awsebcli==3.27.8
+awsebcli==3.27.9
